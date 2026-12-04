@@ -6,27 +6,37 @@ at TasproMarketing (2022 – 2026), mainly for clients in Canada.
 ## Featured projects
 
 ### DentiFlow Dentistry — [dentiflow.ca](https://dentiflow.ca)
-![DentiFlow Dentistry](dentiflow.png)
+
+![DentiFlow Dentistry](dentiflow.JPG)
+
 Full website for a family and cosmetic dental clinic in Thornhill, Ontario:
 service pages, online booking, new-patient forms, insurance information and a blog.
 
 ### Fifth St Dental — [fifthstdental.com](https://fifthstdental.com)
-![Fifth St Dental](fifthstdental.png)
+
+![Fifth St Dental](fifthstdental.JPG)
+
 Website for a dental clinic in Etobicoke, Ontario, with online appointment
 booking, patient registration form, FAQ and service pages.
 
 ### DentalLand Leslieville — [dentallandleslieville.ca](https://dentallandleslieville.ca)
-![DentalLand Leslieville](dentallandleslieville.png)
+
+![DentalLand Leslieville](dentalland.JPG)
+
 Clinic website in Toronto with online booking, downloadable adult and child
 patient forms, service pages and a blog.
 
 ### Ajax Aria Dentistry — [ajaxariadentistry.ca](https://ajaxariadentistry.ca)
-![Ajax Aria Dentistry](ajaxaria.png)
+
+![Ajax Aria Dentistry](ajaxaria.JPG)
+
 Dental clinic website in Ajax, Ontario, with booking and contact forms,
 service subpages and location-based pages for nearby neighbourhoods.
 
 ### Mega General — [megageneral.ca](https://megageneral.ca)
-![Mega General](megageneral.png)
+
+![Mega General](megageneral.JPG)
+
 Website for a luxury custom home builder in Toronto: service pages,
 project portfolio and a free-consultation contact form.
 
